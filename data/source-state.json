@@ -3,29 +3,21 @@
     "status": 200,
     "hash": "ff26348eef875e5a7a76"
   },
-  "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card": {
+  "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card": {
     "status": 200,
-    "hash": "8c1102a60c1639d613b0"
+    "hash": "93212c3298183800569f"
   },
   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/diners-club-black-metal-edition": {
     "status": 200,
     "hash": "923ddeec53420797566d"
   },
+  "https://www.hdfcbank.com/personal/pay/cards/credit-cards/swiggy-hdfc-bank-credit-card": {
+    "status": 200,
+    "hash": "8c1102a60c1639d613b0"
+  },
   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-infinity-hdfc-bank-credit-card": {
     "status": 200,
     "hash": "9462d54625688d6eacf9"
-  },
-  "https://www.hdfcbank.com/personal/pay/cards/credit-cards/infinia-credit-card": {
-    "status": 200,
-    "hash": "93212c3298183800569f"
-  },
-  "https://www.sbicard.com/en/personal/credit-cards/shopping/simplysave-sbi-card.page": {
-    "status": 200,
-    "hash": "61213147328b1dc42c27"
-  },
-  "https://www.sbicard.com/en/personal/credit-cards/shopping/simplyclick-sbi-card.page": {
-    "status": 200,
-    "hash": "64b77f7b706efccd10fc"
   },
   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/millennia-credit-card": {
     "status": 200,
@@ -33,23 +25,55 @@
   },
   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card": {
     "status": 200,
-    "hash": "cd0ed50f71bbeb53fc1f"
+    "hash": "0916b1c6647f1d1fbee9"
+  },
+  "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card": {
+    "status": 200,
+    "hash": "ecfe2e44245bd6a49b06"
+  },
+  "https://www.sbicard.com/en/personal/credit-cards/shopping/simplyclick-sbi-card.page": {
+    "status": 200,
+    "hash": "64b77f7b706efccd10fc"
+  },
+  "https://www.sbicard.com/en/personal/credit-cards/shopping/simplysave-sbi-card.page": {
+    "status": 200,
+    "hash": "61213147328b1dc42c27"
   },
   "https://www.sbicard.com/en/personal/credit-cards/rewards/cashback-sbi-card.page": {
     "status": 200,
     "hash": "5dcb0b8d8d0ccf1866f5"
   },
-  "https://www.hdfcbank.com/personal/pay/cards/credit-cards/regalia-gold-credit-card": {
-    "status": 200,
-    "hash": "dc9cc3022046bb13ac5b"
-  },
   "https://www.hdfcbank.com/personal/pay/cards/credit-cards/marriott-bonvoy-hdfc-bank-credit-card": {
     "status": 0,
     "hash": null
   },
-  "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card.page": {
+  "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card/features-benefits": {
     "status": 200,
-    "hash": "85590a19f5ff7d501e79"
+    "hash": "3a6be5fb803435097921"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card/indianoil-axis-bank-credit-card/features-benefits": {
+    "status": 200,
+    "hash": "4a217f9f185322c3d212"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card/olympus-credit-card": {
+    "status": 200,
+    "hash": "3a6be5fb803435097921"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card/axis-bank-ace-credit-card/features-benefits": {
+    "status": 200,
+    "hash": "62bdad35cc4625e6d5a7"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card/neo-credit-card/features-benefits": {
+    "status": 200,
+    "hash": "60053fcc6f4bc1325d54"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card/airtel-axis-bank-credit-card/features-benefits": {
+    "status": 200,
+    "hash": "adf84a29691157efe156"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card/axis-bank-select-credit-card/features-benefits": {
+    "status": 200,
+    "hash": "79441b073f96334ec51c"
   },
   "https://www.sbicard.com/en/personal/credit-cards/lifestyle/sbi-card-elite.page": {
     "status": 200,
@@ -59,61 +83,53 @@
     "status": 200,
     "hash": "5e796e064d5cb30cf0ea"
   },
-  "https://www.axisbank.com/retail/cards/credit-card/olympus-credit-card": {
-    "status": 200,
-    "hash": "3a6be5fb803435097921"
-  },
-  "https://www.axisbank.com/retail/cards/credit-card/axis-bank-atlas-credit-card/features-benefits": {
-    "status": 200,
-    "hash": "3a6be5fb803435097921"
-  },
-  "https://www.axisbank.com/retail/cards/credit-card/neo-credit-card/features-benefits": {
-    "status": 200,
-    "hash": "60053fcc6f4bc1325d54"
-  },
-  "https://www.axisbank.com/retail/cards/credit-card/axis-bank-select-credit-card/features-benefits": {
-    "status": 200,
-    "hash": "d28674471ad353b6bd89"
-  },
-  "https://www.axisbank.com/retail/cards/credit-card/airtel-axis-bank-credit-card/features-benefits": {
-    "status": 200,
-    "hash": "adf84a29691157efe156"
-  },
-  "https://www.axisbank.com/retail/cards/credit-card/axis-bank-ace-credit-card/features-benefits": {
-    "status": 200,
-    "hash": "62bdad35cc4625e6d5a7"
-  },
   "https://www.axisbank.com/retail/cards/credit-card/flipkart-axisbank-credit-card/features-benefits": {
     "status": 200,
-    "hash": "671dff2e0e14f1d12198"
+    "hash": "2d2a339b83136b53478e"
   },
-  "https://www.axisbank.com/retail/cards/credit-card/indianoil-axis-bank-credit-card/features-benefits": {
+  "https://www.sbicard.com/en/personal/credit-cards/travel/bpcl-sbi-card.page": {
     "status": 200,
-    "hash": "4a217f9f185322c3d212"
+    "hash": "85590a19f5ff7d501e79"
   },
   "https://www.sbicard.com/en/most-important-terms-and-conditions.page": {
     "status": 200,
-    "hash": "22adea0d1ceb95fbbe21"
+    "hash": "09f2c73356de9909e2de"
   },
-  "https://www.americanexpress.com/in/charge-cards/platinum-card/": {
+  "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html": {
     "status": 200,
-    "hash": "167fd9dffaf3300a4615"
+    "hash": "6d17bbd8cd5136f8a1c2"
   },
   "https://www.americanexpress.com/in/credit-cards/platinum-reserve-credit-card/": {
     "status": 200,
-    "hash": "aa014e8506a6e9159170"
+    "hash": "63aadb34abe4b0f35294"
   },
-  "https://www.idfcfirstbank.com/credit-card/wow": {
+  "https://www.americanexpress.com/in/charge-cards/platinum-card/": {
     "status": 200,
-    "hash": "3cfd7a8c8eb5126ff301"
+    "hash": "e49e1ab1d5ea281f2ac8"
+  },
+  "https://www.kotak.com/en/personal-banking/cards/credit-cards.html": {
+    "status": 200,
+    "hash": "1bad295375262bcd483d"
+  },
+  "https://www.kotak.com/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html": {
+    "status": 200,
+    "hash": "949395fa08a34ff5984d"
+  },
+  "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html": {
+    "status": 200,
+    "hash": "3ed8799220b48414e91d"
   },
   "https://www.idfcfirstbank.com/credit-card/select": {
     "status": 200,
     "hash": "9db564ecc1adbfc07caa"
   },
-  "https://www.kotak.com/en/personal-banking/cards/credit-cards/indian-oil-credit-card.html": {
+  "https://www.idfcfirstbank.com/credit-card/wow": {
     "status": 200,
-    "hash": "81708281701bcb02e434"
+    "hash": "3cfd7a8c8eb5126ff301"
+  },
+  "https://www.idfcfirstbank.com/credit-card/millennia": {
+    "status": 200,
+    "hash": "92715d6a2ab065b485bf"
   },
   "https://www.idfcfirstbank.com/credit-card/classic": {
     "status": 200,
@@ -125,47 +141,31 @@
   },
   "https://www.idfcfirstbank.com/credit-card?cardType=Select": {
     "status": 200,
-    "hash": "68b4bd41bc11eef699c3"
-  },
-  "https://www.idfcfirstbank.com/credit-card/millennia": {
-    "status": 200,
-    "hash": "92715d6a2ab065b485bf"
-  },
-  "https://www.kotak.com/en/personal-banking/cards/credit-cards/white-reserve-credit-card.html": {
-    "status": 200,
-    "hash": "6d17bbd8cd5136f8a1c2"
-  },
-  "https://www.kotak.com/en/personal-banking/cards/credit-cards.html": {
-    "status": 200,
-    "hash": "0be8fd5d7d5c97b73b14"
-  },
-  "https://www.kotak.com/en/personal-banking/cards/credit-cards/league-platinum-card.html": {
-    "status": 200,
-    "hash": "a9c30207de7c5d4a4e75"
+    "hash": "f55ad95d3e5762dfb78c"
   },
   "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/": {
     "status": 200,
-    "hash": "77753c721ad5c2158e9e"
+    "hash": "c97e1624881923d5eb3e"
   },
   "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/": {
     "status": 200,
-    "hash": "b0fb64fa9a6d455570cb"
+    "hash": "345e81a3cfe925364a37"
   },
   "https://www.americanexpress.com/in/charge-cards/gold-card/": {
     "status": 200,
-    "hash": "21c502369a08e451d073"
+    "hash": "6926a86bcecbfb8397db"
   },
   "https://www.americanexpress.com/in/credit-cards/smart-earn-credit-card/": {
     "status": 200,
-    "hash": "34c1a03381421a51fda0"
+    "hash": "24c0ad212d8d7b4ac1a4"
   },
   "https://www.hsbc.co.in/credit-cards/products/visa-platinum/": {
     "status": 200,
-    "hash": "857fa666104f39336ba3"
+    "hash": "f8a566d61ec54111292d"
   },
   "https://www.hsbc.co.in/credit-cards/products/rupay-cashback-credit-card/": {
     "status": 200,
-    "hash": "c45db9fe37b8e22d16f0"
+    "hash": "82ba7f0c18bc4c4fb97c"
   },
   "https://www.yesbank.in/personal-banking/yes-individual/cards/credit-cards/marquee-credit-card": {
     "status": 0,
@@ -191,8 +191,8 @@
     "status": 0,
     "hash": null
   },
-  "https://www.bobcard.co.in/credit-card-types/bobcard-cashback": {
-    "status": 0,
+  "https://www.aubank.in/personal-banking/credit-cards/ixigo-au-travel-credit-card": {
+    "status": 403,
     "hash": null
   },
   "https://aubank.in/personal-banking/credit-cards/au-spont-credit-card": {
@@ -203,47 +203,43 @@
     "status": 403,
     "hash": null
   },
-  "https://www.aubank.in/personal-banking/credit-cards/ixigo-au-travel-credit-card": {
-    "status": 403,
-    "hash": null
-  },
-  "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-private-metal-credit-card": {
+  "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card": {
     "status": 200,
-    "hash": "e3cdc6cda3c9b7be975d"
+    "hash": "8ea3e4c9e9f6c2ca2cd2"
   },
   "https://www.icicibank.com/personal-banking/cards/credit-card/platinum-chip-credit-card": {
     "status": 200,
-    "hash": "fd8aad2fb4b159150f8c"
+    "hash": "d990d1d7f5026e11a077"
   },
-  "https://www.icicibank.com/personal-banking/cards/credit-card/amazon-pay-credit-card": {
-    "status": 200,
-    "hash": "fb12b375aa76ee3e412b"
+  "https://www.bobcard.co.in/credit-card-types/bobcard-cashback": {
+    "status": 0,
+    "hash": null
   },
   "https://www.icicibank.com/personal-banking/cards/credit-card/coral-rupay-credit-card": {
     "status": 200,
     "hash": "2dce119989be26805665"
   },
+  "https://www.icicibank.com/personal-banking/cards/credit-card/emeralde-private-metal-credit-card": {
+    "status": 200,
+    "hash": "95e2d4b23658883a7f19"
+  },
   "https://www.icicibank.com/personal-banking/cards/credit-card/sapphiro-credit-card": {
     "status": 200,
-    "hash": "5f35a005fecdd0eab497"
-  },
-  "https://www.hsbc.co.in/credit-cards/products/premier/": {
-    "status": 200,
-    "hash": "fa6ddfac20d3d943d12e"
+    "hash": "5b2edb2a49a7b1a1fda4"
   },
   "https://www.hsbc.co.in/credit-cards/products/travelone/": {
     "status": 200,
-    "hash": "b0afc9fd0c53c3a2b601"
+    "hash": "9042c23de487dfac0adc"
   },
   "https://www.hsbc.co.in/credit-cards/products/live-plus/": {
     "status": 200,
-    "hash": "5d96322107839f2c918a"
+    "hash": "d407646ab16e6dd80c6a"
+  },
+  "https://www.hsbc.co.in/credit-cards/products/premier/": {
+    "status": 200,
+    "hash": "3968d41054b22e5b9fd8"
   },
   "https://www.bobcard.co.in/credit-card-types/eterna": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest-premium": {
     "status": 0,
     "hash": null
   },
@@ -251,19 +247,7 @@
     "status": 0,
     "hash": null
   },
-  "https://www.bobcard.co.in/credit-card-types/bobcard-uni-goldx": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.bobcard.co.in/credit-card-types/select": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.bobcard.co.in/credit-card-types/premier": {
+  "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest-premium": {
     "status": 0,
     "hash": null
   },
@@ -275,10 +259,6 @@
     "status": 0,
     "hash": null
   },
-  "https://www.bobcard.co.in/credit-card-types/prime": {
-    "status": 0,
-    "hash": null
-  },
   "https://www.bobcard.co.in/credit-card-types/tiara": {
     "status": 0,
     "hash": null
@@ -287,16 +267,40 @@
     "status": 0,
     "hash": null
   },
-  "https://www.bobcard.co.in/credit-card-types/snapdeal-bobcard": {
+  "https://www.bobcard.co.in/credit-card-types/prime": {
     "status": 0,
     "hash": null
   },
-  "https://www.bobcard.co.in/credit-card-types/irctc-credit-card": {
+  "https://www.bobcard.co.in/credit-card-types/premier": {
+    "status": 0,
+    "hash": null
+  },
+  "https://www.bobcard.co.in/credit-card-types/select": {
+    "status": 0,
+    "hash": null
+  },
+  "https://www.bobcard.co.in/credit-card-types/bobcard-uni-goldx": {
+    "status": 0,
+    "hash": null
+  },
+  "https://www.bobcard.co.in/credit-card-types/bobcard-etihad-guest": {
     "status": 0,
     "hash": null
   },
   "https://bankofindia.co.in/documents/20121/135684/BOI-Credit-Card-MITC-updated-pdf1.pdf/3f93a4be-d615-1973-feed-c3f3293f9e46?t=1743248116732": {
     "status": 403,
+    "hash": null
+  },
+  "https://www.bobcard.co.in/credit-card-types/snapdeal-bobcard": {
+    "status": 0,
+    "hash": null
+  },
+  "https://www.canarabank.bank.in/pages/rupay-select-credit-card": {
+    "status": 200,
+    "hash": "5695a9edac85eee957ed"
+  },
+  "https://www.bobcard.co.in/credit-card-types/irctc-credit-card": {
+    "status": 0,
     "hash": null
   },
   "https://www.sbicard.com/en/personal/credit-cards/bom-simplysave-sbi-card.html": {
@@ -311,32 +315,32 @@
     "status": 200,
     "hash": "73417443f96c4f8ef836"
   },
-  "https://www.cityunionbank.com/filemanager/Nov25/Mktg_v4.pdf": {
-    "status": 0,
-    "hash": null
+  "https://www.canarabank.bank.in/visa-classic-credit-card": {
+    "status": 200,
+    "hash": "fc51ee171a96cdb1e69b"
+  },
+  "https://www.canarabank.bank.in/rupay-platinum-credit-card": {
+    "status": 200,
+    "hash": "f04cda5c6e8a86252a53"
+  },
+  "https://www.canarabank.bank.in/mastercard-gold-credit-card": {
+    "status": 200,
+    "hash": "c51a99a5437e904d25e6"
   },
   "https://www.cityunionbank.com/cub-salaryse-level-up-credit-card": {
     "status": 0,
     "hash": null
   },
-  "https://www.canarabank.bank.in/mastercard-gold-credit-card": {
-    "status": 200,
-    "hash": "3ffc94b9ac3b3971c636"
-  },
-  "https://www.canarabank.bank.in/visa-classic-credit-card": {
-    "status": 200,
-    "hash": "c234d8402a47adcab777"
-  },
-  "https://www.canarabank.bank.in/pages/rupay-select-credit-card": {
-    "status": 200,
-    "hash": "d84ad16b50502094b6d6"
-  },
-  "https://www.canarabank.bank.in/rupay-platinum-credit-card": {
-    "status": 200,
-    "hash": "a7e9c668c2d46a9044e5"
-  },
-  "https://www.csb.co.in/pdf/Edge_CSB_Bank_RuPay_Credit_Card-KFS.pdf": {
+  "https://www.cityunionbank.com/filemanager/Nov25/Mktg_v4.pdf": {
     "status": 0,
+    "hash": null
+  },
+  "https://www.dbs.com/newsroom/DBS_Bank_India_launches_its_first_invite_only_credit_card": {
+    "status": 200,
+    "hash": "da67a36cb321b9d3f306"
+  },
+  "https://equitas.bank.in/personal-banking/pay/credit-cards/selfe-credit-card/": {
+    "status": 503,
     "hash": null
   },
   "https://www.csb.co.in/pdf/key_fact_statement_edge_csb_bank_credit_card_2025.pdf": {
@@ -347,52 +351,40 @@
     "status": 0,
     "hash": null
   },
-  "https://www.cityunionbank.com/creditcard": {
-    "status": 200,
-    "hash": "e4e064db4f7d80e611cd"
-  },
-  "https://www.dcb.bank.in/personal/cards/secured-card/dcb-novio-credit-card": {
-    "status": 200,
-    "hash": "07eff96bcbd30065f94b"
-  },
-  "https://www.dcb.bank.in/personal/cards/secured-card/dcb-payless-select-card": {
-    "status": 200,
-    "hash": "845474ab0ff7bc38bff3"
-  },
-  "https://www.dcb.bank.in/personal/cards/secured-card/dcb-payless-platinum-card": {
-    "status": 200,
-    "hash": "fe82c0f8393e99a334af"
-  },
-  "https://equitas.bank.in/personal-banking/pay/credit-cards/selfe-credit-card/": {
-    "status": 503,
-    "hash": null
-  },
-  "https://www.cityunionbank.com/filemanager/Nov25/KFS_Salary_SE.pdf": {
+  "https://www.csb.co.in/pdf/Edge_CSB_Bank_RuPay_Credit_Card-KFS.pdf": {
     "status": 0,
     "hash": null
-  },
-  "https://www.dhanbank.com/pdf/cc/Most_Imp_Terms_Conditions.pdf": {
-    "status": 200,
-    "hash": "418ff9721b66ae528414"
-  },
-  "https://www.dbs.com/newsroom/DBS_Bank_India_launches_its_first_invite_only_credit_card": {
-    "status": 200,
-    "hash": "da67a36cb321b9d3f306"
   },
   "https://www.esafbank.com/storage/2024/11/Credit-Card-Most-Important-Terms-And-Conditions-MITC.pdf": {
     "status": 403,
     "hash": null
   },
-  "https://www.federal.bank.in/visa-imperio-credit-card?inheritRedirect=true": {
+  "https://www.dcb.bank.in/personal/cards/secured-card/dcb-novio-credit-card": {
     "status": 200,
+    "hash": "07eff96bcbd30065f94b"
+  },
+  "https://www.dcb.bank.in/personal/cards/secured-card/dcb-payless-platinum-card": {
+    "status": 200,
+    "hash": "fe82c0f8393e99a334af"
+  },
+  "https://www.dcb.bank.in/personal/cards/secured-card/dcb-payless-select-card": {
+    "status": 200,
+    "hash": "845474ab0ff7bc38bff3"
+  },
+  "https://www.dhanbank.com/pdf/cc/Most_Imp_Terms_Conditions.pdf": {
+    "status": 200,
+    "hash": "418ff9721b66ae528414"
+  },
+  "https://www.cityunionbank.com/filemanager/Nov25/KFS_Salary_SE.pdf": {
+    "status": 0,
     "hash": null
   },
-  "https://www.federal.bank.in/visa-signet-credit-card?inheritRedirect=true": {
-    "status": 200,
+  "https://www.cityunionbank.com/creditcard": {
+    "status": 0,
     "hash": null
   },
-  "https://www.federal.bank.in/visa-celesta-credit-card?inheritRedirect=true": {
-    "status": 200,
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-aura-edge-visa-and-mastercard-credit-card-easy-credit.html": {
+    "status": 406,
     "hash": null
   },
   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html": {
@@ -403,17 +395,33 @@
     "status": 406,
     "hash": null
   },
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-aura-edge-visa-and-mastercard-credit-card-easy-credit.html": {
-    "status": 406,
-    "hash": null
+  "https://www.indianbank.in/wp-content/uploads/2019/03/CREDIT-CARD-FEATURES-AND-BENEFITS-6.pdf": {
+    "status": 200,
+    "hash": "0a693ef0544dc01c61a9"
+  },
+  "https://www.idbibank.in/Winnings-credit-card.aspx": {
+    "status": 200,
+    "hash": "01eaec60b15cabaa368f"
+  },
+  "https://www.idbibank.in/Euphoria-credit-card.aspx": {
+    "status": 200,
+    "hash": "56b994ad3a982f0d66e9"
   },
   "https://www.idfcfirstbank.com/content/dam/idfcfirstbank/pdf/news-media/press-release/FIRST-SWYP-PR-0412.pdf": {
     "status": 200,
     "hash": "08c13c4a45254898bbc5"
   },
-  "https://www.indianbank.in/wp-content/uploads/2019/03/CREDIT-CARD-FEATURES-AND-BENEFITS-6.pdf": {
+  "https://www.federal.bank.in/visa-signet-credit-card?inheritRedirect=true": {
     "status": 200,
-    "hash": "0a693ef0544dc01c61a9"
+    "hash": "611c67cac47dba624e4d"
+  },
+  "https://www.federal.bank.in/visa-celesta-credit-card?inheritRedirect=true": {
+    "status": 200,
+    "hash": "9dfb02e28bc4ba746ad3"
+  },
+  "https://www.federal.bank.in/visa-imperio-credit-card?inheritRedirect=true": {
+    "status": 200,
+    "hash": "8e1958af71bc61e97bf7"
   },
   "https://www.idfcfirstbank.com/content/dam/idfcfirstbank/pdf/news-media/press-release/Press-Release-IDFC-FIRST-Bank-Launches-all-new-FIRST-EARN-RuPay-Credit-Card.pdf": {
     "status": 200,
@@ -423,12 +431,8 @@
     "status": 200,
     "hash": "843ea23d08a732db73a7"
   },
-  "https://www.idbibank.in/Winnings-credit-card.aspx": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.idbibank.in/Euphoria-credit-card.aspx": {
-    "status": 0,
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html": {
+    "status": 406,
     "hash": null
   },
   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/platinum-visa-credit-card.html/": {
@@ -439,23 +443,19 @@
     "status": 0,
     "hash": null
   },
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/tiger-credit-card.html": {
-    "status": 406,
-    "hash": null
-  },
   "https://www.getonecard.app/faq/": {
     "status": 200,
     "hash": "421c525f480dfaeea766"
   },
-  "https://jkb.bank.in/transactions/services/credit-cards": {
-    "status": 200,
-    "hash": "ba19f6c9daaabdced716"
+  "https://www.pnbcard.in/EMT.html": {
+    "status": 0,
+    "hash": null
   },
   "https://www.pnbcard.in/types13.html": {
     "status": 0,
     "hash": null
   },
-  "https://www.pnbcard.in/EMT.html": {
+  "https://pnbcard.in/types8.html": {
     "status": 0,
     "hash": null
   },
@@ -467,13 +467,13 @@
     "status": 0,
     "hash": null
   },
-  "https://pnbcard.in/types8.html": {
+  "https://jkb.bank.in/transactions/services/credit-cards": {
     "status": 0,
     "hash": null
   },
   "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/banking-tnc/karnataka-prime-tnc.pdf": {
-    "status": 200,
-    "hash": "cb72db415aaa575727d0"
+    "status": 0,
+    "hash": null
   },
   "https://www.yesbank.in/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf?channelToken=21f7ccfa2fc3401091938f541a6f8f2a&download=false": {
     "status": 0,
@@ -487,15 +487,11 @@
     "status": 0,
     "hash": null
   },
-  "https://pnbcard.in/types6.html": {
-    "status": 0,
-    "hash": null
-  },
   "https://www.pnbcard.in/types14.html": {
     "status": 0,
     "hash": null
   },
-  "https://www.pnbcard.in/types15.html": {
+  "https://pnbcard.in/types6.html": {
     "status": 0,
     "hash": null
   },
@@ -511,21 +507,25 @@
     "status": 0,
     "hash": null
   },
-  "https://webassets.rblbank.com/document/credit-cards/terms-conditions-platinum-maxima.pdf": {
-    "status": 0,
-    "hash": null
-  },
   "https://webassets.rblbank.com/document/Credit%20Cards/CardsScheduleCharges.pdf": {
     "status": 0,
     "hash": null
   },
-  "https://www.rblbank.com/indianoil-rbl-bank-xtra-credit-card": {
-    "status": 200,
-    "hash": "263d7f8ee8356c00c030"
+  "https://webassets.rblbank.com/document/credit-cards/terms-conditions-platinum-maxima.pdf": {
+    "status": 0,
+    "hash": null
+  },
+  "https://www.pnbcard.in/types15.html": {
+    "status": 0,
+    "hash": null
   },
   "https://www.rblbank.com/api/v1/doc/document/credit-cards/play-credit-card-terms-and-conditions.pdf": {
     "status": 200,
     "hash": "dbcf7ac64058af8b0fa7"
+  },
+  "https://www.rblbank.com/indianoil-rbl-bank-xtra-credit-card": {
+    "status": 200,
+    "hash": "263d7f8ee8356c00c030"
   },
   "https://webassets.rblbank.com/document/credit-cards/tnc-shoprite-credit-card.pdf": {
     "status": 0,
@@ -539,9 +539,29 @@
     "status": 403,
     "hash": null
   },
+  "https://www.southindianbank.bank.in/personal/cards/credit-card/sib-one-co-branded-credit-card": {
+    "status": 403,
+    "hash": null
+  },
+  "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-sbi-card-prime.html": {
+    "status": 200,
+    "hash": "e0a3dc099e2cd5233d0c"
+  },
+  "https://www.sc.bank.in/credit-cards/rewards-credit-card/": {
+    "status": 200,
+    "hash": "1739313147403e4a2705"
+  },
   "https://www.sc.bank.in/credit-cards/manhattan-platinum/": {
     "status": 200,
     "hash": "a1324c20c6b640da3de7"
+  },
+  "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/": {
+    "status": 200,
+    "hash": "a731c97c83e4999fb284"
+  },
+  "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-simplysave-sbi-card.html": {
+    "status": 200,
+    "hash": "d31a40e7046545c8deae"
   },
   "https://www.sc.bank.in/credit-cards/platinum-rewards/": {
     "status": 200,
@@ -550,26 +570,6 @@
   "https://www.rblbank.com/personal-banking/cards/credit-cards/platinum-traveleasy-credit-card": {
     "status": 200,
     "hash": "83e003f6abdd8f43504e"
-  },
-  "https://www.southindianbank.bank.in/personal/cards/credit-card/sib-one-co-branded-credit-card": {
-    "status": 403,
-    "hash": null
-  },
-  "https://www.sc.bank.in/credit-cards/easemytrip-credit-card/": {
-    "status": 200,
-    "hash": "a731c97c83e4999fb284"
-  },
-  "https://www.sc.bank.in/credit-cards/rewards-credit-card/": {
-    "status": 200,
-    "hash": "1739313147403e4a2705"
-  },
-  "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-sbi-card-prime.html": {
-    "status": 200,
-    "hash": "e0a3dc099e2cd5233d0c"
-  },
-  "https://www.sbicard.com/en/personal/credit-cards/south-indian-bank-simplysave-sbi-card.html": {
-    "status": 200,
-    "hash": "d31a40e7046545c8deae"
   },
   "https://www.rblbank.com/personal-banking/cards/credit-cards/world-safari-credit-card": {
     "status": 200,
@@ -587,97 +587,93 @@
     "status": 200,
     "hash": "6a5550d91b7c6a9bfc12"
   },
-  "https://www.utkarsh.bank/xsite/assests/personal_credit_card/SuperCard_Key_Fact_Statement_KFS.pdf": {
+  "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card": {
     "status": 200,
-    "hash": "ff9e975e3cf22fc481a7"
+    "hash": "86035d67c5330ff12b3f"
   },
-  "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-signature-credit-card": {
+  "https://www.hdfc.bank.in/credit-cards/freedom-credit-card": {
     "status": 200,
-    "hash": "11bed854dfa90a8a42dc"
-  },
-  "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card": {
-    "status": 200,
-    "hash": "19b0a61ba12a2bd2eb56"
-  },
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-credit-card": {
-    "status": 200,
-    "hash": "f70773f89b68d31e4b68"
+    "hash": "76f3a665030fc1a08a0d"
   },
   "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-plus-credit-card": {
     "status": 200,
     "hash": "4022414ed8dc867b885a"
   },
-  "https://www.hdfc.bank.in/credit-cards/freedom-credit-card": {
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-freecharge-credit-card": {
     "status": 200,
-    "hash": "b0d4565ce83b62eedbd3"
+    "hash": "f70773f89b68d31e4b68"
   },
-  "https://www.hdfc.bank.in/credit-cards/diners-privilege-credit-card": {
+  "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-signature-credit-card": {
     "status": 200,
-    "hash": "86035d67c5330ff12b3f"
+    "hash": "2f6557dfb667e11cec40"
+  },
+  "https://www.axis.bank.in/cards/credit-card/fibe-axis-bank-credit-card": {
+    "status": 200,
+    "hash": "d8fb7c3cdc3e4000eddc"
   },
   "https://unioncards.unionbankofindia.co.in/HTML/ADB_NEXTERIA_ABOUT.html": {
     "status": 200,
     "hash": "eb98a63810905200b5ed"
   },
+  "https://www.utkarsh.bank/xsite/assests/personal_credit_card/SuperCard_Key_Fact_Statement_KFS.pdf": {
+    "status": 200,
+    "hash": "ff9e975e3cf22fc481a7"
+  },
   "https://unioncards.unionbankofindia.co.in/access/keyFactStmt%21go.action": {
     "status": 200,
     "hash": "5ee906b5f497d0d6ad79"
   },
+  "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card": {
+    "status": 200,
+    "hash": "b435d51dd53c1f1702a0"
+  },
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/zen-signature-credit-card.html": {
+    "status": 200,
+    "hash": "24f5a46082a5217eb325"
+  },
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro": {
+    "status": 200,
+    "hash": "8f21815320ef40678d86"
+  },
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card": {
+    "status": 200,
+    "hash": "42d22f0f67f15c7a8268"
+  },
   "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card/signature-credit-card": {
     "status": 200,
-    "hash": "4b474b28c50c713be782"
+    "hash": "932d292298b81f20efab"
   },
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card/platinum-card": {
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/kotak-811-credit-card.html": {
     "status": 200,
-    "hash": "d11b1da61a51366d56f9"
+    "hash": "bda31c4085dd2c27e925"
+  },
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/mojo-platinum-credit-card.html": {
+    "status": 200,
+    "hash": "01d168a91a4823e5af57"
   },
   "https://www.icici.bank.in/personal-banking/cards/credit-card/times-black-icici-credit-card": {
     "status": 200,
     "hash": "deaed7c4b6befb126325"
   },
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card": {
+  "https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles-elite.html": {
     "status": 200,
-    "hash": "0d872852056a594ab850"
-  },
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-sapphiro": {
-    "status": 200,
-    "hash": "d8b6e39113ebf2105f2f"
-  },
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card": {
-    "status": 200,
-    "hash": "9852f9c549649e9f537a"
-  },
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/kotak-811-credit-card.html": {
-    "status": 200,
-    "hash": "ec4c1a27ed4c8d35b45c"
-  },
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/mojo-platinum-credit-card.html": {
-    "status": 200,
-    "hash": "8b527acab610a5334b74"
-  },
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/zen-signature-credit-card.html": {
-    "status": 200,
-    "hash": "03f679475d5659316723"
+    "hash": "47bb340c58856ba73419"
   },
   "https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles.html": {
     "status": 200,
     "hash": "02b6c2ceb01052dea562"
   },
-  "https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles-elite.html": {
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/makemytrip-icici-bank-credit-card": {
     "status": 200,
-    "hash": "47bb340c58856ba73419"
+    "hash": "15320eff2aa4776d4c82"
   },
-  "https://www.hdfc.bank.in/credit-cards/indianoil-hdfc-bank-credit-card": {
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/adani-icici-credit-card/platinum-card": {
     "status": 200,
-    "hash": "4325a3b706c87c65d406"
+    "hash": "c3be78888d73ef76ca2e"
   },
-  "https://pnbcard.in/types17.html": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html": {
-    "status": 406,
-    "hash": null
+  "https://www.hdfc.bank.in/business-credit-cards/biz-grow-credit-card": {
+    "status": 200,
+    "hash": "65bf1737ab489df80f5d"
   },
   "https://www.sbicard.com/en/personal/credit-cards/sbi-card-miles-prime.html": {
     "status": 200,
@@ -687,17 +683,17 @@
     "status": 200,
     "hash": "25ad51efb6f52b6961c2"
   },
-  "https://www.axisbank.com/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-axis-bank-primus-credit-card.pdf": {
+  "https://www.hdfcbank.com/personal/pay/cards/business-credit-cards": {
     "status": 200,
-    "hash": "03ecce7f599d333f09ec"
+    "hash": "df0f216de15225a3614c"
   },
-  "https://www.hdfc.bank.in/business-credit-cards/biz-grow-credit-card": {
-    "status": 200,
-    "hash": "65bf1737ab489df80f5d"
+  "https://pnbcard.in/types17.html": {
+    "status": 0,
+    "hash": null
   },
-  "https://www.sbicard.com/en/personal/credit-cards/irctc-premier-card.html": {
+  "https://www.hdfcbank.com/personal/pay/cards/credit-cards": {
     "status": 200,
-    "hash": "a4ed1a4f8ff5480dd5bc"
+    "hash": "970885bb8f1d2d5f4438"
   },
   "https://www.sbicard.com/en/personal/credit-cards/tata-neu-plus-sbi-card.html": {
     "status": 200,
@@ -707,79 +703,87 @@
     "status": 200,
     "hash": "876729c9da2def48af9e"
   },
-  "https://www.hdfcbank.com/personal/pay/cards/business-credit-cards": {
+  "https://www.sbicard.com/en/personal/credit-cards/irctc-premier-card.html": {
     "status": 200,
-    "hash": "df0f216de15225a3614c"
+    "hash": "a4ed1a4f8ff5480dd5bc"
   },
-  "https://www.hdfcbank.com/personal/pay/cards/credit-cards": {
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html": {
+    "status": 406,
+    "hash": null
+  },
+  "https://www.axisbank.com/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-axis-bank-primus-credit-card.pdf": {
     "status": 200,
-    "hash": "ca5bae3eff7c7ac74b28"
+    "hash": "77dbccd02ab3883a7c41"
   },
   "https://www.yesbank.in/content/published/api/v1.1/assets/CONTD4E6F94378934CA8AA1378574C96C340/native/usage_guide_yes_bank_wellness_plus_cc_pdf.pdf?channelToken=21f7ccfa2fc3401091938f541a6f8f2a&download=false": {
     "status": 0,
     "hash": null
   },
-  "https://www.idfcfirst.bank.in/credit-card/diamond-reserve-credit-card": {
+  "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card": {
     "status": 200,
-    "hash": "bb95a7f9a317a74cc479"
-  },
-  "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/gaj": {
-    "status": 200,
-    "hash": "15705f436e6b7a46c778"
-  },
-  "https://www.idfcfirst.bank.in/credit-card/hello-cashback-credit-card": {
-    "status": 200,
-    "hash": "e7d7b12a535fbe5bd9a6"
-  },
-  "https://www.idfcfirstbank.com/credit-card": {
-    "status": 200,
-    "hash": "68b4bd41bc11eef699c3"
-  },
-  "https://www.icicibank.com/personal-banking/cards/credit-card": {
-    "status": 200,
-    "hash": "5f35a005fecdd0eab497"
-  },
-  "https://www.axisbank.com/retail/cards/credit-card": {
-    "status": 200,
-    "hash": "c2eec0b0a54cef24dbc5"
-  },
-  "https://www.sbicard.com/en/personal/credit-cards.page": {
-    "status": 200,
-    "hash": "225a2f73b85967ceda03"
-  },
-  "https://www.idfcfirst.bank.in/credit-card/quantum-plus-credit-card": {
-    "status": 200,
-    "hash": "bb856c204d9775cb41c8"
-  },
-  "https://www.idfcfirst.bank.in/credit-card/wow-black-credit-card": {
-    "status": 200,
-    "hash": "cc2dca8045e02e8997b0"
+    "hash": "0ff484b651ee6099fd51"
   },
   "https://www.hdfc.bank.in/credit-cards/phonepe-hdfc-bank-uno-credit-card": {
     "status": 200,
     "hash": "73c5fd40ee30b618aa9c"
   },
-  "https://www.hdfc.bank.in/credit-cards/swiggy-ornge-hdfc-bank-credit-card": {
-    "status": 200,
-    "hash": "0ff484b651ee6099fd51"
-  },
   "https://www.hdfc.bank.in/credit-cards/swiggy-blck-hdfc-bank-credit-card": {
     "status": 200,
     "hash": "32cd58d5af4dc053ae12"
   },
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-private.html": {
-    "status": 406,
+  "https://www.icicibank.com/personal-banking/cards/credit-card": {
+    "status": 200,
+    "hash": "84c761af3475308b22b0"
+  },
+  "https://www.axisbank.com/retail/cards/credit-card": {
+    "status": 200,
+    "hash": "f021523fb83c19b31c8b"
+  },
+  "https://www.idfcfirst.bank.in/credit-card/metal-credit-card/gaj": {
+    "status": 200,
+    "hash": "15705f436e6b7a46c778"
+  },
+  "https://www.idfcfirst.bank.in/credit-card/wow-black-credit-card": {
+    "status": 200,
+    "hash": "cc2dca8045e02e8997b0"
+  },
+  "https://www.idfcfirst.bank.in/credit-card/diamond-reserve-credit-card": {
+    "status": 200,
+    "hash": "bb95a7f9a317a74cc479"
+  },
+  "https://www.idfcfirst.bank.in/credit-card/quantum-plus-credit-card": {
+    "status": 200,
+    "hash": "bb856c204d9775cb41c8"
+  },
+  "https://www.idfcfirst.bank.in/credit-card/hello-cashback-credit-card": {
+    "status": 200,
+    "hash": "e7d7b12a535fbe5bd9a6"
+  },
+  "https://www.sbicard.com/en/personal/credit-cards.page": {
+    "status": 200,
+    "hash": "225a2f73b85967ceda03"
+  },
+  "https://www.idfcfirstbank.com/credit-card": {
+    "status": 200,
+    "hash": "0f9fe473de1d4ef7fb73"
+  },
+  "https://www.aubank.in/personal-banking/credit-cards": {
+    "status": 403,
     "hash": null
   },
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/solitaire-credit-card.html": {
-    "status": 406,
-    "hash": null
+  "https://www.idfcfirst.bank.in/credit-card/indigo-credit-card": {
+    "status": 200,
+    "hash": "4395324b142bd4ee627f"
+  },
+  "https://www.idfcfirst.bank.in/credit-card/lic-credit-card": {
+    "status": 200,
+    "hash": "aae81f82bb5ae0e1aa0a"
+  },
+  "https://www.kotak.com/en/personal-banking/cards/credit-cards/business-credit-card.html": {
+    "status": 200,
+    "hash": "9a98cb94e8cdd650b21d"
   },
   "https://www.indusind.bank.in/in/en/personal/cards/credit-card/jio-bp-mobility-credit-card.html": {
-    "status": 406,
-    "hash": null
-  },
-  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/epay-amex-card.html": {
     "status": 406,
     "hash": null
   },
@@ -791,105 +795,89 @@
     "status": 406,
     "hash": null
   },
-  "https://www.aubank.in/personal-banking/credit-cards": {
-    "status": 403,
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/solitaire-credit-card.html": {
+    "status": 406,
     "hash": null
   },
-  "https://www.idfcfirst.bank.in/credit-card/lic-credit-card": {
-    "status": 200,
-    "hash": "aae81f82bb5ae0e1aa0a"
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/indulge-credit-card.html": {
+    "status": 406,
+    "hash": null
   },
-  "https://www.idfcfirst.bank.in/credit-card/indigo-credit-card": {
-    "status": 200,
-    "hash": "4395324b142bd4ee627f"
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/epay-amex-card.html": {
+    "status": 406,
+    "hash": null
   },
-  "https://www.kotak.com/en/personal-banking/cards/credit-cards/business-credit-card.html": {
-    "status": 200,
-    "hash": "2e41e8d5066b4811df58"
-  },
-  "https://www.rblbank.com/personal-banking/cards/credit-cards": {
-    "status": 200,
-    "hash": "36ce86e1971d424cd658"
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-private.html": {
+    "status": 406,
+    "hash": null
   },
   "https://www.hsbc.co.in/credit-cards/": {
     "status": 200,
     "hash": "8de4a06f9edf30160014"
   },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/lumiere-credit-card": {
-    "status": 200,
-    "hash": "a11625ebb1a2141cde94"
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-legacy-credit-card.html": {
+    "status": 406,
+    "hash": null
   },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/nova-credit-card": {
-    "status": 200,
-    "hash": "59252587638a470c54c2"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-safari-plus-credit-card": {
-    "status": 200,
-    "hash": "79ee38cfa61057141dab"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-shoppers-stop-gold-credit-card": {
-    "status": 200,
-    "hash": "4d41c9a36ce045750e80"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card": {
-    "status": 200,
-    "hash": "2661f4383ec8cec6494a"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-shoppers-stop-black-credit-card": {
-    "status": 200,
-    "hash": "4c5a3fc2a0d4375fda63"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/jalsa-credit-card": {
-    "status": 200,
-    "hash": "aed6f923b99b08336ba5"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-safari-lite-credit-card": {
-    "status": 200,
-    "hash": "e545e400ae41bb8ae276"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/apex-credit-card": {
-    "status": 200,
-    "hash": "bafa941c1bc402238a34"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/irctc-rbl-bank-credit-card": {
-    "status": 200,
-    "hash": "048fadb3f4a29f3a749e"
+  "https://www.indusind.bank.in/in/en/personal/cards/credit-card/pioneer-heritage-credit-card.html": {
+    "status": 406,
+    "hash": null
   },
   "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-shoppers-stop-platinum-credit-card": {
     "status": 200,
     "hash": "ce1f1c5af9e06542b23c"
   },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/platinum-delight-credit-card": {
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-safari-plus-credit-card": {
     "status": 200,
-    "hash": "3249faa764ebb783c6d1"
+    "hash": "79ee38cfa61057141dab"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/irctc-rbl-bank-credit-card": {
+    "status": 200,
+    "hash": "048fadb3f4a29f3a749e"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/nova-credit-card": {
+    "status": 200,
+    "hash": "59252587638a470c54c2"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/jalsa-credit-card": {
+    "status": 200,
+    "hash": "aed6f923b99b08336ba5"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-shoppers-stop-gold-credit-card": {
+    "status": 200,
+    "hash": "4d41c9a36ce045750e80"
+  },
+  "https://www.rblbank.com/personal-banking/cards/credit-cards": {
+    "status": 200,
+    "hash": "36ce86e1971d424cd658"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/lumiere-credit-card": {
+    "status": 200,
+    "hash": "a11625ebb1a2141cde94"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-shoppers-stop-black-credit-card": {
+    "status": 200,
+    "hash": "4c5a3fc2a0d4375fda63"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/apex-credit-card": {
+    "status": 200,
+    "hash": "bafa941c1bc402238a34"
   },
   "https://www.pnbcard.in/types.html": {
     "status": 0,
     "hash": null
   },
-  "https://www.bobcard.co.in/credit-card": {
-    "status": 0,
-    "hash": null
-  },
-  "https://bankofindia.co.in/credit-card": {
-    "status": 403,
-    "hash": null
-  },
-  "https://www.sc.bank.in/credit-cards/beyond-credit-card/": {
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/platinum-maxima-plus-credit-card": {
     "status": 200,
-    "hash": "3fc8f9ead5582f48233a"
-  },
-  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-patanjali-swarn-credit-card": {
-    "status": 200,
-    "hash": "61c2a91f1cea669280b6"
+    "hash": "2661f4383ec8cec6494a"
   },
   "https://www.sc.bank.in/credit-cards/priority-banking-visa-infinite/": {
     "status": 200,
     "hash": "22ae6bfd9d770c2900d1"
   },
-  "https://www.sc.bank.in/credit-cards/digismart-card/": {
-    "status": 200,
-    "hash": "6a6fff26131c7ed46510"
+  "https://www.bobcard.co.in/credit-card": {
+    "status": 0,
+    "hash": null
   },
   "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-patanjali-vishisht-credit-card": {
     "status": 200,
@@ -899,20 +887,40 @@
     "status": 200,
     "hash": "3aa37cafbef82307985a"
   },
-  "https://www.unionbankofindia.bank.in/en/details/pm-svanidhi-credit-card": {
+  "https://www.sc.bank.in/credit-cards/beyond-credit-card/": {
     "status": 200,
-    "hash": "12579d4c7b95f74efe19"
+    "hash": "3fc8f9ead5582f48233a"
   },
-  "https://www.unionbankofindia.bank.in/en/details/union-sparsh-credit-card": {
+  "https://www.sc.bank.in/credit-cards/digismart-card/": {
     "status": 200,
-    "hash": "7e8bebd0ef141d6dd47d"
+    "hash": "6a6fff26131c7ed46510"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-safari-lite-credit-card": {
+    "status": 200,
+    "hash": "e545e400ae41bb8ae276"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/platinum-delight-credit-card": {
+    "status": 200,
+    "hash": "3249faa764ebb783c6d1"
+  },
+  "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-patanjali-swarn-credit-card": {
+    "status": 200,
+    "hash": "61c2a91f1cea669280b6"
   },
   "https://www.unionbankofindia.co.in/en/listing/credit-card": {
     "status": 0,
     "hash": null
   },
+  "https://bankofindia.co.in/credit-card": {
+    "status": 403,
+    "hash": null
+  },
   "https://www.kvb.co.in/personal/cards/credit-cards/": {
     "status": 0,
+    "hash": null
+  },
+  "https://equitas.bank.in/personal-banking/pay/credit-cards/": {
+    "status": 503,
     "hash": null
   },
   "https://gokiwi.in/": {
@@ -923,41 +931,33 @@
     "status": 200,
     "hash": "0a693ef0544dc01c61a9"
   },
-  "https://cityunionbank.com/csk-srh-mitc-kfs": {
-    "status": 0,
-    "hash": null
+  "https://www.unionbankofindia.bank.in/en/details/pm-svanidhi-credit-card": {
+    "status": 200,
+    "hash": "12579d4c7b95f74efe19"
   },
-  "https://equitas.bank.in/personal-banking/pay/credit-cards/": {
-    "status": 503,
-    "hash": null
+  "https://www.unionbankofindia.bank.in/en/details/union-sparsh-credit-card": {
+    "status": 200,
+    "hash": "7e8bebd0ef141d6dd47d"
   },
   "https://www.idbibank.in/credit-card.aspx": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-infinite-credit-card": {
     "status": 200,
-    "hash": "eed23349420dd12ce2c4"
-  },
-  "https://www.sbmbank.co.in/": {
-    "status": 200,
-    "hash": "70ca9d2eaec06667ce5e"
-  },
-  "https://www.tmb.bank.in/personal/savings/tmb-phoenix-rupay-credit-card": {
-    "status": 200,
-    "hash": "b15c2f3c2714be27d218"
+    "hash": "d47cca303228b04b678a"
   },
   "https://www.tmb.bank.in/personal/retail-cards/tmb-wings-rupay-credit-card": {
     "status": 200,
-    "hash": "5ec30573be7045d65d79"
+    "hash": "ad3a9fad89e28f1d7d64"
   },
   "https://tmb.bank.in/": {
     "status": 200,
-    "hash": "b4d35f0f0e8dc9024d19"
+    "hash": "4c125a5fc599bce29b69"
   },
   "https://www.bandhanbank.com/sites/default/files/2020-12/PressReleaseCreditCard.pdf": {
     "status": 200,
     "hash": "211e1afdc96c5c0692b3"
+  },
+  "https://cityunionbank.com/csk-srh-mitc-kfs": {
+    "status": 0,
+    "hash": null
   },
   "https://bankofindia.co.in/documents/20121/23409404/BOI_CREDITCARD_MITC_2024.pdf/dd42e196-be18-ee7b-9118-faaee453f03a?t=1712738856087": {
     "status": 403,
@@ -967,93 +967,105 @@
     "status": 0,
     "hash": null
   },
-  "https://www.indusind.com/in/en/personal/cards/credit-card/intermiles-voyage-amex-credit-card.html": {
-    "status": 406,
-    "hash": null
-  },
-  "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/signature-credit-card": {
-    "status": 200,
-    "hash": "8ea426f4dc6b91a13d32"
-  },
   "https://www.icici.bank.in/personal-banking/cards/credit-card/emirates-skywards/emirates-rubyx": {
     "status": 200,
-    "hash": "ff047c2dda35a4f26bd5"
+    "hash": "b218e544341f14befa05"
   },
   "https://www.dbs.com/in/credit-cards/credit-card-consolidated-mitc.pdf": {
     "status": 200,
     "hash": "6e5311d1d2a7429f0406"
   },
-  "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card": {
+  "https://www.axis.bank.in/cards/credit-card/samsung-axis-bank-infinite-credit-card": {
     "status": 200,
-    "hash": "2ce90769ef7aeda693a9"
+    "hash": "eed23349420dd12ce2c4"
+  },
+  "https://www.icici.bank.in/personal-banking/cards/credit-card/makemytrip/signature-credit-card": {
+    "status": 200,
+    "hash": "42537d8fee701d03b7c1"
   },
   "https://www.icici.bank.in/personal-banking/cards/credit-card/manchester-signature-card": {
     "status": 200,
-    "hash": "784cbbcd28ea810cf86c"
+    "hash": "b3839b18a92f1ae1bed1"
+  },
+  "https://www.indusind.com/in/en/personal/cards/credit-card/intermiles-voyage-amex-credit-card.html": {
+    "status": 406,
+    "hash": null
   },
   "https://www.sbicard.com/en/faq/bom-sbi-secured-co-brand-card-program-discontinuation.page": {
     "status": 200,
-    "hash": "7fbdb13c277b7fbe8906"
+    "hash": "8542b0fe20c3a9b8b663"
   },
-  "https://www.sbicard.com/en/customer-notices.page": {
+  "https://www.tmb.bank.in/personal/savings/tmb-phoenix-rupay-credit-card": {
     "status": 200,
-    "hash": "fcb9f98467f34e9262ba"
+    "hash": "1e741ee3f4e1b8660bed"
   },
-  "https://www.rblbank.com/api/v1/doc/document/credit-cards/edition-card-1-423.pdf": {
+  "https://www.sbmbank.co.in/": {
     "status": 200,
-    "hash": "db87600aa56c71549e03"
+    "hash": "73144a7d4050fa7fa47a"
   },
   "https://www.hdfcbank.com/content/bbp/repositories/723fb80a-2dde-42a3-9793-7ae1be57c87f/?path=%2FPersonal%2FPay%2FCards%2FCredit+Card%2FCredit+Card+Landing+Page%2FCredit+Cards%2FCommercial%2FFAQs-Paytm-HDFC-Bank-Credit-Cards.pdf": {
     "status": 0,
     "hash": null
   },
-  "https://www.pnbcard.in/": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.southindianbank.com/content/personal-banking/credit-cards/385": {
-    "status": 0,
-    "hash": null
-  },
-  "https://www.sc.bank.in/credit-cards/": {
+  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html": {
     "status": 200,
-    "hash": "0d287ef98c9ff6c1b1ca"
+    "hash": "1bad295375262bcd483d"
+  },
+  "https://www.axis.bank.in/cards/credit-card/axis-bank-aura-credit-card": {
+    "status": 200,
+    "hash": "74b4324fba14f481c400"
   },
   "https://www.americanexpress.com/in/credit-cards/all-cards/": {
     "status": 200,
     "hash": "b2cb838169dd8ae6f29a"
   },
-  "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards.html": {
-    "status": 200,
-    "hash": "0be8fd5d7d5c97b73b14"
-  },
   "https://www.kotak.bank.in/en/personal-banking/cards/credit-cards/get-movie-credit-cards.html": {
     "status": 200,
-    "hash": "2ade08126cd6c7e7208f"
+    "hash": "e741eaa031a06e8627c7"
   },
-  "https://www.federalbank.co.in/credit-cards": {
+  "https://www.sc.bank.in/credit-cards/": {
     "status": 200,
+    "hash": "0d287ef98c9ff6c1b1ca"
+  },
+  "https://www.pnbcard.in/": {
+    "status": 0,
     "hash": null
   },
   "https://www.rbl.bank.in/personal-banking/cards/credit-cards/category": {
     "status": 200,
     "hash": "99ba08d693250393461e"
   },
+  "https://www.rblbank.com/api/v1/doc/document/credit-cards/edition-card-1-423.pdf": {
+    "status": 200,
+    "hash": "db87600aa56c71549e03"
+  },
   "https://www.idfcfirst.bank.in/credit-card": {
     "status": 200,
-    "hash": "68b4bd41bc11eef699c3"
+    "hash": "0f9fe473de1d4ef7fb73"
   },
-  "https://www.unionbankofindia.bank.in/en/listing/credit-cards": {
+  "https://www.sbicard.com/en/customer-notices.page": {
     "status": 200,
-    "hash": "11ac232422df6e157bd8"
+    "hash": "cc14e3d545df46ecde2b"
+  },
+  "https://www.federalbank.co.in/credit-cards": {
+    "status": 200,
+    "hash": "f1ea0e8986aab41ab44b"
   },
   "https://www.sbicard.com/en/personal/sbi-credit-card.page": {
     "status": 200,
-    "hash": "a7a8b8ea1de6f136e2a8"
+    "hash": "c05e3d86e3b3557f75f5"
   },
-  "https://canarabank.com/": {
-    "status": 200,
-    "hash": "83d3de5127514be7bdad"
+  "https://www.southindianbank.com/content/personal-banking/credit-cards/385": {
+    "status": 0,
+    "hash": null
+  },
+  "https://karnatakabank.com/personal/cards/credit-cards": {
+    "status": 403,
+    "hash": null
+  },
+  "https://www.scapia.cards/": {
+    "status": 403,
+    "hash": null
   },
   "https://www.getonecard.app/": {
     "status": 200,
@@ -1063,44 +1075,44 @@
     "status": 0,
     "hash": null
   },
-  "https://www.scapia.cards/": {
-    "status": 403,
+  "https://bankofmaharashtra.in/credit-card": {
+    "status": 0,
     "hash": null
   },
-  "https://karnatakabank.com/personal/cards/credit-cards": {
-    "status": 403,
+  "https://www.dbs.com/digibank/in/cards/credit-cards": {
+    "status": 200,
+    "hash": "65821f9d4ac89fccf04e"
+  },
+  "https://www.unionbankofindia.bank.in/en/listing/credit-cards": {
+    "status": 200,
+    "hash": "11ac232422df6e157bd8"
+  },
+  "https://www.dcbbank.com/": {
+    "status": 200,
+    "hash": "a6f61a080a28f7018a42"
+  },
+  "https://bandhanbank.com/": {
+    "status": 200,
+    "hash": "8f897a0bc4ce25621b34"
+  },
+  "https://www.dhanbank.com/credit-cards/": {
+    "status": 200,
+    "hash": "8b5a8d24d88ca07d3e2a"
+  },
+  "https://canarabank.com/": {
+    "status": 200,
+    "hash": "ed698dde4c03646b10c2"
+  },
+  "https://equitas.bank.in/": {
+    "status": 503,
     "hash": null
   },
   "https://www.esafbank.com/": {
     "status": 403,
     "hash": null
   },
-  "https://www.dhanbank.com/credit-cards/": {
-    "status": 200,
-    "hash": "8b5a8d24d88ca07d3e2a"
-  },
-  "https://www.dcbbank.com/": {
-    "status": 200,
-    "hash": "a6f61a080a28f7018a42"
-  },
-  "https://equitas.bank.in/": {
-    "status": 503,
-    "hash": null
-  },
-  "https://bandhanbank.com/": {
-    "status": 200,
-    "hash": "8f897a0bc4ce25621b34"
-  },
-  "https://www.dbs.com/digibank/in/cards/credit-cards": {
-    "status": 200,
-    "hash": "65821f9d4ac89fccf04e"
-  },
   "https://www.utkarsh.bank/": {
     "status": 200,
-    "hash": "6c7a039cc06441cc4450"
-  },
-  "https://bankofmaharashtra.in/credit-card": {
-    "status": 0,
-    "hash": null
+    "hash": "eab72cc23c41520db7ea"
   }
 }
